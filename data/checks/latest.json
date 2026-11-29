@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:25:04Z",
+ "generated": "2026-11-29T06:18:38Z",
  "latest": {
   "pravo-novosibirsk|russia/novosibirsk/acts": {
    "attempt": 1,
@@ -13,43 +13,25 @@
    },
    "census": {
     "checked": 1361,
-    "current": 1348,
+    "current": 1361,
     "gone": 0,
-    "held": 1348,
-    "newest_in_repo": "2026-11-20",
-    "pending": 13,
-    "repo": 1348,
+    "held": 1361,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 1361,
     "source_in_scope": 1361
    },
-   "check_id": "ru-pravo-novosibirsk-20261128T055039Z",
-   "commits": {
-    "count": 2,
-    "from": "762f9722ddb0809ae86a6c80d6510c10996d7616",
-    "to": "cf05c1b7f9b0a5c196e744e747bd084f3a3d4071"
-   },
+   "check_id": "ru-pravo-novosibirsk-20261129T054438Z",
+   "commits": null,
    "corpus": "russia/novosibirsk/acts",
    "error": null,
-   "finished": "2026-11-28T05:51:27Z",
+   "finished": "2026-11-29T05:45:22Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region54: 1361 law-type documents listed (every page read); 1348 held here; 13 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region54: 1361 law-type documents listed (every page read); 1361 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "5400202611270001",
-     "5400202611270002",
-     "5400202611270006",
-     "5400202611270007",
-     "5400202611270008",
-     "5400202611270009",
-     "5400202611270010",
-     "5400202611270011",
-     "5400202611270012",
-     "5400202611270013",
-     "5400202611270014",
-     "5400202611270015",
-     "5400202611270016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -57,40 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "5400202611270001",
-     "5400202611270002",
-     "5400202611270006",
-     "5400202611270007",
-     "5400202611270008",
-     "5400202611270009",
-     "5400202611270010",
-     "5400202611270011",
-     "5400202611270012",
-     "5400202611270013",
-     "5400202611270014",
-     "5400202611270015",
-     "5400202611270016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1361 law-type documents in block region54; newest published 2026-11-27",
    "source": "pravo-novosibirsk",
-   "started": "2026-11-28T05:50:39Z",
+   "started": "2026-11-29T05:44:38Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
