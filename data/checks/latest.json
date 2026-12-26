@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:10:42Z",
+ "generated": "2026-12-26T21:15:06Z",
  "latest": {
   "pravo-novosibirsk|russia/novosibirsk/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-novosibirsk-20261222T150544Z",
+   "check_id": "ru-pravo-novosibirsk-20261226T211027Z",
    "commits": null,
    "corpus": "russia/novosibirsk/acts",
    "error": "RuntimeError: russia-novosibirsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:05:46Z",
+   "finished": "2026-12-26T21:10:29Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-novosibirsk",
-   "started": "2026-12-22T15:05:44Z",
+   "started": "2026-12-26T21:10:27Z",
    "unexplained": 0,
    "verify": null
   }
